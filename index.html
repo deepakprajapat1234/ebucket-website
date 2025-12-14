@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>eBucket</title>
+</head>
+<body>
+  <h1>Welcome to eBucket</h1>
+  <p>Admin Login Below</p>
+
+  <input id="u" placeholder="Username"><br><br>
+  <input id="p" type="password" placeholder="Password"><br><br>
+  <button onclick="login()">Login</button>
+
+  <script>
+    function login(){
+      var u = document.getElementById("u").value;
+      var p = document.getElementById("p").value;
+      if(u==="admin" && p==="Deepak2003"){
+        document.body.innerHTML = "<h1>Welcome Admin – eBucket Panel</h1>";
+      } else {
+        alert("Wrong Login");
+      }
+    }
+  </script>
+</body>
+</html>
